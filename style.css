@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:"Rockwell","Modern No. 20";
+  background-color:#FFFFFF;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #94fc9d;
+  color: rgb(249, 255, 251);
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  background: #70bf72;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.8rem 1.2rem;
+  transition: background0.3s;
+}
+
+nav a:hover, nav a.active {
+  background: #A5C4A8;
+  background: #A5C4A8;
+}
+
+/* Sections */
+.section {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px hsla(126, 86%, 66%, 0.1);
+}
+
+.section h2 {
+  color: #a3f6b9 ;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Tips cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #70bf72;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 5px solid ;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h3 {
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+}
+
+/* Budget section */
+.budget ul {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+.budget li {
+  background: #f1f5f9;
+  padding: 0.8rem;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+}
+
+.budget strong {
+  color: #70bf72;
+}
+
+/* Contact */
+.contact {
+  text-align: center;
+}
+
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background: #70bf72;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #70bf72;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #70bf72;
+  background: #70bf72;
+  color: white;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .section {
+    margin: 1rem;
+    padding: 1rem;
+  }
+}
+
+/* === ABOUT US VIDEO SECTION === */
+.video-section {
+  text-align: center;
+  padding: 50px 20px;
+  background-color:white; /* white */
+  border-radius: 10px;
+  margin: 30px auto;
+  max-width: 1000px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.video-section h2 {
+  color: #a3f6b9; /* green */
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.video-section p {
+  color: black;
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+/* Style for the figure containing the video */
+.video-figure {
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+/* Video styling */
+.video-figure video {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 3px solid #70bf72;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Caption below the video */
+.video-figure figcaption {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #a3f6b9;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 600px) {
+  .video-section {
+    padding: 30px 10px;
+  }
+
+  .video-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .video-section p {
+    font-size: 1rem;
+  }
+}
